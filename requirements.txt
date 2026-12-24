@@ -1,1 +1,5 @@
-streamlit
+streamlit>=1.45
+pandas
+numpy
+plotly
+altair
